@@ -1,0 +1,31 @@
+html {
+    scroll-behavior: smooth;
+}
+.section-title {
+    color: #333333 !important;
+    font-size: 1.6rem;
+}
+.bg-light-section {
+    background-color: #fcfcfc;
+}
+.border-custom {
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+}
+.btn-reg {
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+.card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08) !important;
+    border-color: #0d6efd;
+}
+.list-group-item strong {
+    display: inline-block;
+    width: 60px;
+}
